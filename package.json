@@ -1,0 +1,16 @@
+{
+  "name": "yt-proxy",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "@distube/ytdl-core": "^4.13.4",
+    "yt-dlp-exec": "^3.0.7",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
